@@ -1,5 +1,5 @@
 # Ex.05 Restaurant Website
-# Date: 07/12/2026
+# Date: 20/12/2026
 # AIM: 
 To develop a static Restaurant website to display the food items and services provided by them.
 
@@ -112,7 +112,7 @@ index.html
 
     <footer>
         <p>&copy; 2026 Royal Spice Restaurant. All Rights Reserved.</p>
-        <p>Designed by ANUSIYA S</p>
+        <p>Designed by Narmatha S</p>
     </footer>
 
 </body>
@@ -240,7 +240,7 @@ menu.html
 
     <footer>
         <p>&copy; 2026 Royal Spice Restaurant. All Rights Reserved.</p>
-        <p>Designed by ANUSIYA S</p>
+        <p>Designed by Narmatha S</p>
     </footer>
 
 </body>
@@ -331,7 +331,7 @@ administration.html
 
     <footer>
         <p>&copy; 2026 Royal Spice Restaurant. All Rights Reserved.</p>
-        <p>Designed by ANUSIYA S</p>
+        <p>Designed by Narmatha S</p>
     </footer>
 
 </body>
@@ -421,7 +421,7 @@ contact.html
 
     <footer>
         <p>&copy; 2026 Royal Spice Restaurant. All Rights Reserved.</p>
-        <p>Designed by ANUSIYA S</p>
+        <p>Designed by Narmatha S</p>
     </footer>
 
 </body>
@@ -473,12 +473,13 @@ urlpatterns = [
 ]
 ```
 # OUTPUT:
-![alt text](<Screenshot 2026-12-07 003539.png>)
+<img width="1918" height="1066" alt="Screenshot 2026-12-20 101415" src="https://github.com/user-attachments/assets/8d11deec-862f-4854-95a7-c82cf19e1a1a" />
+<img width="1916" height="1067" alt="Screenshot 2026-12-20 101435" src="https://github.com/user-attachments/assets/5a2427dc-c6e1-402f-bffe-33e0ca4183c5" />
+<img width="1917" height="1077" alt="Screenshot 2026-12-20 101507" src="https://github.com/user-attachments/assets/27672bcb-3178-4f02-8c2d-1be25cef1979" />
+<img width="1918" height="1078" alt="Screenshot 2026-12-20 101534" src="https://github.com/user-attachments/assets/b427e128-8ccd-46bb-b33d-0c9a6502baac" />
 
-![alt text](<Screenshot 2026-12-07 003618.png>)
-![alt text](<Screenshot 2026-12-07 003636.png>)
 
-![alt text](<Screenshot 2026-12-07 003653.png>)
+
 
 
 # RESULT:
